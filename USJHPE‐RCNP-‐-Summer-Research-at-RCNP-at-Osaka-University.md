@@ -12,6 +12,8 @@
 
 [Week7-Murakhovskiy-presentation.pdf](pdf/Week7-Murakhovskiy-presentation.pdf)
 
+[Week7-Pecar.pdf](https://github.com/user-attachments/files/16334866/Week7-Pecar.pdf)
+
 # Week 6
 [Week6-Dulya.pdf](pdf/Week6-Dulya.pdf)
 
