@@ -1,7 +1,7 @@
 # Week 8
 
 
-# Week 7
+# Week 7 (July 15 - July 19, 2024)
 [Week7-Dulya.pdf](pdf/Week7-Dulya.pdf)
 
 [Week7-Gardella.pdf](pdf/Week7-Gardella.pdf)
