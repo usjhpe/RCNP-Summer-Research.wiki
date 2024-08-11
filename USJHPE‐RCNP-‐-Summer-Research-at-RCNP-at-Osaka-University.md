@@ -1,6 +1,26 @@
-# Week 9 (July 29 - Aug 2, 2024)
+# Final Reports (June 3 - Aug 2, 2024)
 
-# Week 8 (July 22 - July 26, 2024)
+[Final-Report-Dulya-Mozdzierz.pdf](https://github.com/user-attachments/files/16575433/Final-Report-Dulya-Mozdzierz.pdf)
+
+[Final-Report-Murakhovskiy.pdf](https://github.com/user-attachments/files/16575436/Final-Report-Murakhovskiy.pdf)
+
+# RCNP Presentations (July 25, 2024)
+
+[RCNP Presentation-Dulya-Mozdzierz.pdf](https://github.com/user-attachments/files/16575440/RCNP.Presentation-Dulya-Mozdzierz.pdf)
+
+[RCNP-Presentation-Murakhovskiy.pdf](https://github.com/user-attachments/files/16575441/RCNP-Presentation-Murakhovskiy.pdf)
+
+# Week 8-9 (July 22 - Aug 2, 2024)
+
+[Week8-Gardella.pdf](https://github.com/user-attachments/files/16575445/Week8-Gardella.pdf)
+
+[Week8-Murakhovskiy-Presentation.pdf](https://github.com/user-attachments/files/16575446/Week8-Murakhovskiy-Presentation.pdf)
+
+[Week8-Murakhovskiy.pdf](https://github.com/user-attachments/files/16575447/Week8-Murakhovskiy.pdf)
+
+[Week8-Pecar.pdf](https://github.com/user-attachments/files/16575448/Week8-Pecar.pdf)
+
+[Week9-Mozdzierz.pdf](https://github.com/user-attachments/files/16575449/Week9-Mozdzierz.pdf)
 
 # Week 7 (July 15 - July 19, 2024)
 [Week7-Dulya.pdf](pdf/Week7-Dulya.pdf)
