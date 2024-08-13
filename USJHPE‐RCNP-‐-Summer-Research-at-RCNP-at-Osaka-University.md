@@ -18,7 +18,15 @@
 
 [RCNP-Presentation-Murakhovskiy.pdf](https://github.com/user-attachments/files/16602366/RCNP-Presentation-Murakhovskiy.pdf)
 
-# Week 9 (July 29 - Aug 2, 2024)
+# DNP-CEU Abstracts (October 7 - October 10, 2024)
+
+[CEU-Abstract-Dulya-Mozdzierz.pdf](https://github.com/user-attachments/files/16602467/CEU-Abstract-Dulya-Mozdzierz.pdf)
+
+[CEU-Abstract-Murakhovskiy.pdf](https://github.com/user-attachments/files/16602468/CEU-Abstract-Murakhovskiy.pdf)
+
+[CEU-Abstract-Pecar.pdf](https://github.com/user-attachments/files/16602469/CEU-Abstract-Pecar.pdf)
+
+# Week 8 (July 29 - August 2, 2024)
 
 [Week9-Dulya.pdf](https://github.com/user-attachments/files/16602400/Week9-Dulya.pdf)
 
