@@ -1,14 +1,22 @@
 # Final Reports (June 3 - Aug 2, 2024)
 
-[Final-Report-Dulya-Mozdzierz.pdf](https://github.com/user-attachments/files/16575433/Final-Report-Dulya-Mozdzierz.pdf)
+[Final-Report-Dulya-Mozdzierz.pdf](https://github.com/user-attachments/files/16602349/Final-Report-Dulya-Mozdzierz.pdf)
 
-[Final-Report-Murakhovskiy.pdf](https://github.com/user-attachments/files/16575436/Final-Report-Murakhovskiy.pdf)
+[Final-Report-Gardella.pdf](https://github.com/user-attachments/files/16602350/Final-Report-Gardella.pdf)
+
+[Final-Report-Murakhovskiy.pdf](https://github.com/user-attachments/files/16602351/Final-Report-Murakhovskiy.pdf)
+
+[Final-Report-Pecar.pdf](https://github.com/user-attachments/files/16602352/Final-Report-Pecar.pdf)
 
 # RCNP Presentations (July 25, 2024)
 
-[RCNP Presentation-Dulya-Mozdzierz.pdf](https://github.com/user-attachments/files/16575440/RCNP.Presentation-Dulya-Mozdzierz.pdf)
+[RCNP-Presentation-Dulya-Mozdzierz.pdf](https://github.com/user-attachments/files/16602360/RCNP-Presentation-Dulya-Mozdzierz.pdf)
 
-[RCNP-Presentation-Murakhovskiy.pdf](https://github.com/user-attachments/files/16575441/RCNP-Presentation-Murakhovskiy.pdf)
+[RCNP-Presentation-Pecar.pdf](https://github.com/user-attachments/files/16602370/RCNP-Presentation-Pecar.pdf)
+
+[RCNP-Presentation-Gardella.pdf](https://github.com/user-attachments/files/16602364/RCNP-Presentation-Gardella.pdf)
+
+[RCNP-Presentation-Murakhovskiy.pdf](https://github.com/user-attachments/files/16602366/RCNP-Presentation-Murakhovskiy.pdf)
 
 # Week 8-9 (July 22 - Aug 2, 2024)
 
