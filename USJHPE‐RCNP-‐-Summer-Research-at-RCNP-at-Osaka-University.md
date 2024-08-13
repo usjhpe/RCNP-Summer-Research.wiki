@@ -26,7 +26,7 @@
 
 [CEU-Abstract-Pecar.pdf](https://github.com/user-attachments/files/16602469/CEU-Abstract-Pecar.pdf)
 
-# Week 8 (July 29 - August 2, 2024)
+# Week 9 (July 29 - August 2, 2024)
 
 [Week9-Dulya.pdf](https://github.com/user-attachments/files/16602400/Week9-Dulya.pdf)
 
