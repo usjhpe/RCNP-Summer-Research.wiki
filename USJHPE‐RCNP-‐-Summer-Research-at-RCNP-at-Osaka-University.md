@@ -18,19 +18,34 @@
 
 [RCNP-Presentation-Murakhovskiy.pdf](https://github.com/user-attachments/files/16602366/RCNP-Presentation-Murakhovskiy.pdf)
 
-# Week 8-9 (July 22 - Aug 2, 2024)
+# Week 9 (July 29 - Aug 2, 2024)
 
-[Week8-Gardella.pdf](https://github.com/user-attachments/files/16575445/Week8-Gardella.pdf)
+[Week9-Dulya.pdf](https://github.com/user-attachments/files/16602400/Week9-Dulya.pdf)
 
-[Week8-Murakhovskiy-Presentation.pdf](https://github.com/user-attachments/files/16575446/Week8-Murakhovskiy-Presentation.pdf)
+[Week9-Gardella.pdf](https://github.com/user-attachments/files/16602401/Week9-Gardella.pdf)
 
-[Week8-Murakhovskiy.pdf](https://github.com/user-attachments/files/16575447/Week8-Murakhovskiy.pdf)
+[Week9-Mozdzierz.pdf](https://github.com/user-attachments/files/16602402/Week9-Mozdzierz.pdf)
 
-[Week8-Pecar.pdf](https://github.com/user-attachments/files/16575448/Week8-Pecar.pdf)
+[Week9-Murakhovskiy.pdf](https://github.com/user-attachments/files/16602403/Week9-Murakhovskiy.pdf)
 
-[Week9-Mozdzierz.pdf](https://github.com/user-attachments/files/16575449/Week9-Mozdzierz.pdf)
+[Week9-Pecar.pdf](https://github.com/user-attachments/files/16602404/Week9-Pecar.pdf)
+
+# Week 8 (July 22 - July 27, 2024)
+
+[Week8-Dulya.pdf](https://github.com/user-attachments/files/16602436/Week8-Dulya.pdf)
+
+[Week8-Gardella.pdf](https://github.com/user-attachments/files/16602437/Week8-Gardella.pdf)
+
+[Week8-Mozdzierz.pdf](https://github.com/user-attachments/files/16602438/Week8-Mozdzierz.pdf)
+
+[Week8-Pecar.pdf](https://github.com/user-attachments/files/16602441/Week8-Pecar.pdf)
+
+[Week8-Murakhovskiy-Presentation.pdf](https://github.com/user-attachments/files/16602439/Week8-Murakhovskiy-Presentation.pdf)
+
+[Week8-Murakhovskiy.pdf](https://github.com/user-attachments/files/16602440/Week8-Murakhovskiy.pdf)
 
 # Week 7 (July 15 - July 19, 2024)
+
 [Week7-Dulya.pdf](pdf/Week7-Dulya.pdf)
 
 [Week7-Gardella.pdf](pdf/Week7-Gardella.pdf)
