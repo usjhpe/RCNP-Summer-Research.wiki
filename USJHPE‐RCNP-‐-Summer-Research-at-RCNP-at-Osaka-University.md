@@ -2,7 +2,7 @@
 
 [Final-Report-Dulya-Mozdzierz.pdf](https://github.com/user-attachments/files/16602349/Final-Report-Dulya-Mozdzierz.pdf)
 
-[Final-Report-Gardella.pdf](https://github.com/user-attachments/files/16602350/Final-Report-Gardella.pdf)
+[Final-Report-Gardella.pdf](https://github.com/user-attachments/files/16607534/Final-Report-Gardella.pdf)
 
 [Final-Report-Murakhovskiy.pdf](https://github.com/user-attachments/files/16602351/Final-Report-Murakhovskiy.pdf)
 
